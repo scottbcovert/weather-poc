@@ -1,0 +1,9 @@
+node_modules/
+tmp/
+.sf/
+.sfdx/
+.localdevserver/
+.org-setup.log
+.org-status
+deploy-*.zip
+.DS_Store

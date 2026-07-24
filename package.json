@@ -1,0 +1,17 @@
+{
+  "name": "weather-poc",
+  "private": true,
+  "description": "Weather by zip code for Salesforce — current conditions and forecasts from the National Weather Service",
+  "scripts": {
+    "dev": "scripts/new-worktree.sh",
+    "dev:all": "scripts/new-worktree.sh feature/forecast && scripts/new-worktree.sh feature/hardening && scripts/new-worktree.sh feature/weather-card-lwc",
+    "dev:reset": "scripts/reset-dev.sh",
+    "dev:status": "scripts/org-status.sh",
+    "prettier": "prettier --write \"force-app/**/*.{cls,js,html,json}\"",
+    "prettier:verify": "prettier --check \"force-app/**/*.{cls,js,html,json}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "prettier-plugin-apex": "^2.1.4"
+  }
+}

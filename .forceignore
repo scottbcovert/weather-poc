@@ -1,0 +1,10 @@
+# Non-metadata directories
+package.json
+package-lock.json
+node_modules
+scripts
+docs
+tmp
+README.md
+**/.eslintrc.json
+**/__tests__/**
